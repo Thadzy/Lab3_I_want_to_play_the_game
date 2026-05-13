@@ -1,0 +1,4 @@
+../Src/eeprom_24lc64.c:11:6:EEPROM_WriteByte	1
+../Src/eeprom_24lc64.c:18:9:EEPROM_ReadByte	1
+../Src/eeprom_24lc64.c:26:6:EEPROM_WriteUint16	1
+../Src/eeprom_24lc64.c:34:10:EEPROM_ReadUint16	1

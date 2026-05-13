@@ -1,0 +1,5 @@
+../Src/mcp23s17.c:7:6:MCP23S17_Init	1
+../Src/mcp23s17.c:25:6:MCP23S17_WriteReg	1
+../Src/mcp23s17.c:33:9:MCP23S17_ReadReg	1
+../Src/mcp23s17.c:43:6:MCP23S17_SetLEDs	1
+../Src/mcp23s17.c:49:9:MCP23S17_ReadButtons	1

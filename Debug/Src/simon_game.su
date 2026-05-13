@@ -1,0 +1,12 @@
+../Src/simon_game.c:20:13:uart_print	24	static
+../Src/simon_game.c:25:13:uart_flush	16	static
+../Src/simon_game.c:31:13:wait_for_start	16	static
+../Src/simon_game.c:41:13:show_led	16	static
+../Src/simon_game.c:49:13:play_sequence	24	static
+../Src/simon_game.c:56:16:wait_button	16	static
+../Src/simon_game.c:69:13:generate_sequence	24	static
+../Src/simon_game.c:79:13:save_high_score	16	static
+../Src/simon_game.c:88:13:game_over	80	static
+../Src/simon_game.c:108:13:game_win	80	static
+../Src/simon_game.c:135:6:Simon_Init	24	static
+../Src/simon_game.c:150:6:Simon_Run	80	static
